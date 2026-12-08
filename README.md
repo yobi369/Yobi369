@@ -34,11 +34,6 @@ TypeScript · JavaScript · Python · C++ · React · Node.js · Express · Fast
 
 *This list reflects technologies represented in my projects; it does not imply equal depth or professional experience in every technology.*
 
-## Education and certifications
-
-- Diploma in Information Technology — Zetech University
-- Certifications in Networking, Cybersecurity, and IT Systems Support
-
 ## Engineering principles
 
 I value readable code, reproducible setup instructions, automated tests, explicit security boundaries, and evidence-backed technical claims. I aim to distinguish implemented functionality from experiments and planned work, and to document limitations rather than overstate production readiness.
